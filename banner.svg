@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="eLSanz — Android Modder and Builder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0b0e"/>
+      <stop offset="0.55" stop-color="#171208"/>
+      <stop offset="1" stop-color="#0b0b0e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e27a"/>
+      <stop offset="0.45" stop-color="#e9c767"/>
+      <stop offset="1" stop-color="#b8860b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9c767" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#e9c767" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#e9c767" fill-opacity="0.13"/>
+    </pattern>
+    <style>
+      .title { font: 800 92px 'Segoe UI', Arial, sans-serif; letter-spacing: 2px; }
+      .sub { font: 600 30px 'Segoe UI', Arial, sans-serif; letter-spacing: 6px; }
+      .tag { font: 500 21px 'Segoe UI', Arial, sans-serif; letter-spacing: 3px; }
+      .spin { transform-origin: 1010px 180px; animation: spin 26s linear infinite; }
+      .spin-rev { transform-origin: 1010px 180px; animation: spinrev 38s linear infinite; }
+      .float { animation: float 5s ease-in-out infinite; }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes spinrev { to { transform: rotate(-360deg); } }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+      @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#dots)"/>
+  <ellipse cx="1010" cy="180" rx="300" ry="220" fill="url(#glow)"/>
+  <ellipse cx="120" cy="330" rx="260" ry="150" fill="url(#glow)" opacity="0.6"/>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="none" stroke="#e9c767" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- Code S emblem -->
+  <g class="spin">
+    <circle cx="1006" cy="180" r="140" fill="none" stroke="#4ade80" stroke-opacity="0.5" stroke-width="3" stroke-dasharray="8 16"/>
+    <circle cx="1146" cy="180" r="8" fill="#4ade80"/>
+  </g>
+  <g class="float">
+    <rect x="872" y="96" width="268" height="168" rx="22" fill="#0a0f0c" fill-opacity="0.92" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="904" cy="126" r="8" fill="#ff5f56"/>
+    <circle cx="932" cy="126" r="8" fill="#ffbd2e"/>
+    <circle cx="960" cy="126" r="8" fill="#27c93f"/>
+    <text x="1006" y="228" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="86" font-weight="800"><tspan fill="#4ade80">&lt;</tspan><tspan fill="#f6e27a">S</tspan><tspan fill="#4ade80">/&gt;</tspan></text>
+  </g>
+
+  <!-- headline -->
+  <text x="72" y="128" class="sub" fill="#e9c767">ANDROID MODDER · BUILDER</text>
+  <text x="68" y="222" class="title" fill="#ffffff">eLSanz</text>
+  <rect x="74" y="248" width="150" height="6" rx="3" fill="url(#gold)"/>
+  <text x="72" y="300" class="tag" fill="#d8d2c4">KERNELSU MODULES · KOTLIN APPS · HYPEROS TWEAKS</text>
+
+  <circle cx="74" cy="70" r="5" fill="#e9c767" class="pulse"/>
+  <circle cx="1120" cy="52" r="4" fill="#f6e27a" class="pulse"/>
+  <circle cx="860" cy="318" r="4" fill="#e9c767" class="pulse"/>
+</svg>
